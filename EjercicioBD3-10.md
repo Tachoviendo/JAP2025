@@ -1,6 +1,6 @@
 # Bases de datos
 ### Consulta 11
-Nos sirve realizar un `INNER JOIN` ya que solo queremos la instersecci�n entre ambas tablas
+Nos sirve realizar un `INNER JOIN` ya que solo queremos la instersección entre ambas tablas
 ```SQL
 SELECT
     E.Nombre,
@@ -14,7 +14,7 @@ INNER JOIN
 ```
 
 ### Consulta 12
-Nos sirve realizar un `INNER JOIN` ya que solo queremos la instersecci�n entre ambas tablas y a diferencia de la anterior, ahora filtramos los resultados con la cl�usula `WHERE`
+Nos sirve realizar un `INNER JOIN` ya que solo queremos la instersección entre ambas tablas y a diferencia de la anterior, ahora filtramos los resultados con la cláusula `WHERE`
 
 ```SQL
 SELECT
@@ -40,7 +40,7 @@ WHERE
 
 ```
 ### Consulta 14
-Aca usamos having ya que es necesario haber filtrado aquellos departamentos que tienen m�s de dos empleados.
+Aca usamos having ya que es necesario haber filtrado aquellos departamentos que tienen más de dos empleados.
 ```SQl
 SELECT
     D.Nombre
@@ -56,15 +56,15 @@ HAVING
 
 ### Consulta 15
 Esta consulta cuenta con dos partes ya que se trata de insertardatos en una tabla
-#### A�ado el departamento
+#### Añado el departamento
 ```SQL
 INSERT INTO DEPARTAMENTOS (Codigo, Nombre, Presupuesto)
 VALUES (11, 'Calidad', 40000);
 ```
-#### A�ado el empleado 
+#### Añado el empleado 
 ```SQL
 INSERT INTO EMPLEADOS (DNI, Nombre, Apellidos, Departamento)
-VALUES ('89267109', 'Esther', 'V�zquez', 11);
+VALUES ('89267109', 'Esther', 'Vázquez', 11);
 ```
 
 ### Consulta 16
@@ -99,9 +99,10 @@ WHERE Departamento IN (
 );
 ```
 ### Consulta 20
-NOOOOOO no hay que usar nunca un `DELETE` sin `WHERE` ??????
+NOOOOOO no hay que usar nunca un `DELETE` sin `WHERE` 😱😢😭
 ```SQL
 DELETE FROM EMPLEADOS;
 ```
+
 
 
